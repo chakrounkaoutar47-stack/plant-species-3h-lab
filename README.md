@@ -22,7 +22,7 @@ python train_species_lab.py          # full split (FAST_LAB_MODE = False); add -
 streamlit run app.py
 ```
 
-Live app: `https://<your-app>.streamlit.app` *(fill in after deployment)*
+Live app: **https://plant-species-cnn-lab.streamlit.app**
 
 ---
 
