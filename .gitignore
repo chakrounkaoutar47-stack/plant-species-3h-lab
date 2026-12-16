@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+tensorflow_datasets/
+.streamlit/secrets.toml
+train_log_*.txt
+.claude/
